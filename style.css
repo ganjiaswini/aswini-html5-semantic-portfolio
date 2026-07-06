@@ -1,0 +1,163 @@
+/* Reset */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* Body */
+body{
+    font-family:Arial,sans-serif;
+    line-height:1.6;
+    background:#f4f7fc;
+    color:#333;
+}
+
+/* Skip Link */
+.skip-link{
+    position:absolute;
+    left:-9999px;
+}
+
+.skip-link:focus{
+    left:10px;
+    top:10px;
+    background:#550505;
+    color:#fff;
+    padding:10px;
+    z-index:1000;
+}
+
+/* Header */
+header{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+header h1{
+    margin-bottom:15px;
+    font-size:2.5rem;
+}
+
+/* Navigation */
+nav ul{
+    display:flex;
+    justify-content:center;
+    list-style:none;
+    gap:25px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#00bcd4;
+}
+
+/* Main */
+main{
+    width:90%;
+    max-width:1000px;
+    margin:30px auto;
+}
+
+/* Sections */
+section{
+    background:white;
+    padding:25px;
+    margin-bottom:25px;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+section h2{
+    color:#0077cc;
+    margin-bottom:15px;
+}
+
+/* Skills List */
+section ul{
+    margin-left:20px;
+}
+
+section ul li{
+    margin-bottom:8px;
+}
+
+/* Project Cards */
+article{
+    background:#f9f9f9;
+    border-left:5px solid #0077cc;
+    padding:15px;
+    margin-top:15px;
+    border-radius:5px;
+}
+
+article h3{
+    color:#0077cc;
+    margin-bottom:8px;
+}
+
+/* Form */
+label{
+    display:block;
+    margin-top:15px;
+    font-weight:bold;
+}
+
+input,
+textarea{
+    width:100%;
+    padding:10px;
+    margin-top:5px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+button{
+    margin-top:20px;
+    padding:12px 25px;
+    background:#804f07;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#005fa3;
+}
+
+/* Footer */
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:30px;
+}
+
+/* Responsive */
+@media(max-width:768px){
+
+    nav ul{
+        flex-direction:column;
+        gap:10px;
+    }
+
+    header h1{
+        font-size:2rem;
+    }
+
+    main{
+        width:95%;
+    }
+}
